@@ -1,0 +1,29 @@
+# Python environment
+.venv/
+.pytest_cache/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS / editor files
+.DS_Store
+.vscode/
+
+# Runtime outputs
+downloads/*
+!downloads/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Optional local data artifacts
+checkpoints/*
+!checkpoints/.gitkeep
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+notebooks/*
+!notebooks/.gitkeep
